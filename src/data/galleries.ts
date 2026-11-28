@@ -153,6 +153,16 @@ export const awards: Gallery = {
     },
     // Sport
     {
+      title: 'Champions, Player of the Tournament & Top Scorer: National Champions Cup 2026',
+      issuer: 'National Champions Cup · captained Team Liberia (CULSA)',
+      date: '2026-11',
+      cat: 'Sport',
+      image: A('ncc-portrait'),
+      images: [A('ncc-full'), A('ncc-handover'), A('ncc-champions'), A('ncc-leaderboard'), A('ncc-malawi'), A('ncc-ivorycoast'),
+        A('ncc-zimbabwe'), A('ncc-cameroon'), A('ncc-team'), A('ncc-warmup')],
+      note: 'Captained Liberia to the title, finishing top of the Player of the Tournament race (26 pts) and Super Striker with 4 goals: Liberia 2–2 Cameroon, 1–1 Zimbabwe, 2–0 Ivory Coast and 3–0 Malawi.',
+    },
+    {
       title: 'Champions, Round Robin Tournament',
       issuer: 'Elite Squad FC · Chandigarh University Sports Complex',
       date: '2026-09',
@@ -366,6 +376,7 @@ export const memories: Gallery = {
     { title: 'International Students Sports Meet ’26', cat: 'Sport', image: M('ssm26-flag') },
     { title: 'Basketball at the Sports Meet ’26', cat: 'Sport', image: M('ssm26-shot') },
     { title: 'Turf football with friends', cat: 'Sport', image: M('turf-friends') },
+    { title: 'After the National Champions Cup', cat: 'Sport', image: M('ncc-friend') },
     { title: 'At V.Y.C. Jhikka', cat: 'Sport', image: M('vyc-team') },
     { title: 'Basketball at CU', cat: 'Sport', image: M('cu-basketball-air') },
     { title: 'Home court back in Liberia', cat: 'Sport', image: M('homecourt-1') },
