@@ -153,14 +153,14 @@ export const awards: Gallery = {
     },
     // Sport
     {
-      title: 'Champions, Player of the Tournament & Top Scorer: National Champions Cup 2026',
+      title: 'Player of the Tournament & Top Goal Scorer: National Champions Cup 2026',
       issuer: 'National Champions Cup · captained Team Liberia (CULSA)',
       date: '2026-11',
       cat: 'Sport',
       image: A('ncc-portrait'),
-      images: [A('ncc-full'), A('ncc-handover'), A('ncc-champions'), A('ncc-leaderboard'), A('ncc-malawi'), A('ncc-ivorycoast'),
-        A('ncc-zimbabwe'), A('ncc-cameroon'), A('ncc-team'), A('ncc-warmup')],
-      note: 'Captained Liberia to the title, finishing top of the Player of the Tournament race (26 pts) and Super Striker with 4 goals: Liberia 2–2 Cameroon, 1–1 Zimbabwe, 2–0 Ivory Coast and 3–0 Malawi.',
+      images: [A('ncc-captain'), A('ncc-full'), A('ncc-handover'), A('ncc-champions'), A('ncc-leaderboard'), A('ncc-malawi'), A('ncc-ivorycoast'),
+        A('ncc-zimbabwe'), A('ncc-cameroon'), A('ncc-team'), A('ncc-warmup'), A('ncc-night-1'), A('ncc-night-2'), A('ncc-night-3'), A('ncc-night-4'), A('ncc-night-5')],
+      note: 'The first-ever National Champions Cup in India. Captained Liberia to the title and was named Player of the Tournament (26 pts) and Top Goal Scorer with 4 goals: Liberia 2–2 Cameroon, 1–1 Zimbabwe, 2–0 Ivory Coast and 3–0 Malawi.',
     },
     {
       title: 'Champions, Round Robin Tournament',
