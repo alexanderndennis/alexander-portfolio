@@ -44,14 +44,15 @@ export const flagship: Flagship = {
     {
       name: 'School OS',
       status: 'dev',
-      statusLabel: 'In development',
+      statusLabel: 'Live · in development',
       points: [
         'The next Avenor product, built on the same multi-tenant, permission-driven foundation as Church OS.',
         'Designed for schools to manage students, staff, academic records and parent communication from one workspace.',
         'Reuses the proven core: workspace onboarding, roles and permissions, audit trails, messaging and secure data export.',
       ],
       stack: ['TypeScript', 'React', 'NestJS', 'PostgreSQL'],
-      note: 'Interested in a pilot? <a href="/#contact">Talk to Avenor</a>',
+      links: [{ label: 'school.avenoros.com →', href: 'https://school.avenoros.com' }],
+      note: 'Live and still in development. Interested in a pilot? <a href="/#contact">Talk to Avenor</a>',
     },
   ],
 };
