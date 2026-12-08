@@ -8,16 +8,16 @@ export const site = {
 
   name: 'Alexander N. Dennis',
   nickname: 'The Indian Cowboy',
-  title: 'Alexander N. Dennis | Full-Stack Engineer & Founder of Avenor OS',
+  title: 'Alexander N. Dennis | Computer Science Engineer & Founder of Avenor OS',
   description:
-    'Alexander N. Dennis is a Liberian full-stack engineer, founder of Avenor OS, Computer Science student at Chandigarh University and elected student leader, also known as The Indian Cowboy.',
+    'Alexander N. Dennis is a Liberian Computer Science Engineer with an interest in full-stack development, founder of Avenor OS, Computer Science student at Chandigarh University and elected student leader, also known as The Indian Cowboy.',
 
   origin: 'Monrovia, Liberia → Punjab, India',
   /** HTML */
   lede:
     'Computer Science Engineer with an interest in full-stack development, and founder of <strong>Avenor OS</strong>, building multi-tenant software that helps churches and schools run on clean data instead of paper. Third-year Computer Science &amp; Engineering student at Chandigarh University, elected student leader, athlete and content creator.',
   roles: [
-    'Full-stack engineer',
+    'Computer Science Engineer',
     'Founder · Avenor OS',
     'B.E. CSE · Chandigarh University',
     'Asst. Secretary General · CULSA',
