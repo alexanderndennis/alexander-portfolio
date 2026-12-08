@@ -65,6 +65,20 @@ export type SideProject = Product & {
 
 export const sideProjects: SideProject[] = [
   {
+    name: 'Jescor Learning Center portal',
+    status: 'live',
+    statusLabel: 'Live · in development',
+    intro:
+      'A school management web app and public website built for Jescor Learning Center, covering staff, teachers, students, parents, facilities and records.',
+    points: [
+      'Public school website with <b>in-site text editing</b>, so staff update content without a developer.',
+      'Staff and class portal with <b>class logins</b>; a timetable editor and assignments are being built for the staff launch.',
+      'A standalone build for this school, separate from School OS, delivered under Avenor OS.',
+    ],
+    stack: ['Cloudflare Workers'],
+    links: [{ label: 'jescorlearningcenter.com →', href: 'https://jescorlearningcenter.com' }],
+  },
+  {
     name: 'CampusBite',
     status: 'paused',
     statusLabel: 'Archived · revival planned',
