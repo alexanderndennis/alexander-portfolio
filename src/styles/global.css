@@ -65,9 +65,11 @@ p { margin: 0 }
 .hero .eyebrow { color: var(--band-muted) }
 .hero h1 { font-size: clamp(2.6rem, 7vw, 5.2rem); font-weight: 800; margin: 14px 0 18px }
 .hero h1 .nick { display: block; font-size: .36em; font-weight: 500; letter-spacing: 0; margin-top: 12px; color: var(--band-muted); font-family: var(--f-body); font-style: italic }
+.hero .lede a, .view-head a:not(.back), .contact .ch-head a { color: var(--band-ink); text-decoration: underline; text-decoration-color: var(--band-muted); text-underline-offset: 3px }
+.hero .lede a:hover { text-decoration-color: var(--band-ink) }
 .hero .lede { font-size: 1.14rem; max-width: 34em; color: var(--band-ink); opacity: .92 }
 .roles { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 28px; padding: 0; list-style: none; color: var(--ink) }
-.roles li { font: 500 .82rem var(--f-mono); border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 5px 12px }
+.roles li { color: var(--band-ink); font: 500 .82rem var(--f-mono); border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 5px 12px }
 .cta { display: flex; flex-wrap: wrap; gap: 10px }
 .btn { display: inline-flex; align-items: center; gap: 8px; font: 600 .95rem var(--f-body); padding: 11px 18px; border-radius: 999px; border: 1.5px solid transparent; cursor: pointer; text-decoration: none }
 .btn-light { background: var(--band-ink); color: #5A1420 }
