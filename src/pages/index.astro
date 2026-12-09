@@ -171,7 +171,7 @@ import { galleries } from '../data/galleries';
         <ul class="edu">
           {education.map((e) => (
             <li>
-              <h3>{e.school}</h3><span class="yr">{e.years}</span>
+              <h3>{e.url ? <a href={e.url} target="_blank" rel="noopener">{e.school}</a> : e.school}</h3><span class="yr">{e.years}</span>
               <p>{e.detail}</p>
               {e.ranks && <div class="rank">{e.ranks.map((r) => <span>{r}</span>)}</div>}
             </li>

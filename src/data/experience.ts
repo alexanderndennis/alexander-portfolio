@@ -77,11 +77,12 @@ export const experience: Role[] = [
   },
 ];
 
-export type School = { school: string; years: string; detail: string; ranks?: string[] };
+export type School = { school: string; url?: string; years: string; detail: string; ranks?: string[] };
 
 export const education: School[] = [
   {
     school: 'Chandigarh University',
+    url: 'https://www.cuchd.in/',
     years: '2024 – present',
     detail: 'B.E. Computer Science & Engineering (General), 3rd year · Mohali, Punjab',
     ranks: [

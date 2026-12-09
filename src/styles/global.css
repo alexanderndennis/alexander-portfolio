@@ -170,6 +170,7 @@ blockquote.credo cite { display: block; margin-top: 10px; font: 400 .84rem var(-
 .edu { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--line) }
 .edu li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px 20px; padding: 18px 0; border-bottom: 1px solid var(--line) }
 .edu h3 { margin: 0; font: 700 1.12rem var(--f-display) }
+.edu h3 a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px }
 .edu .yr { font: 500 .84rem var(--f-mono); color: var(--muted); text-align: right; font-variant-numeric: tabular-nums }
 .edu p { grid-column: 1/-1; color: var(--muted); font-size: .94rem }
 .rank { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; grid-column: 1/-1 }
