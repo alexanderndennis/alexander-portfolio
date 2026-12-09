@@ -15,7 +15,7 @@ export const site = {
   origin: 'Monrovia, Liberia → Punjab, India',
   /** HTML */
   lede:
-    'Computer Science Engineer with an interest in full-stack development, and founder of <a href="https://avenoros.com" target="_blank" rel="noopener"><strong>Avenor OS</strong></a>, building multi-tenant software that helps churches and schools run on clean data instead of paper. Third-year Computer Science &amp; Engineering student at Chandigarh University, elected student leader, athlete and content creator.',
+    'Computer Science Engineer with an interest in full-stack development, and founder of <a href="https://avenoros.com" target="_blank" rel="noopener"><strong>Avenor OS</strong></a>, building multi-tenant software that helps churches and schools run on clean data instead of paper. Third-year Computer Science &amp; Engineering student at <a href="https://www.cuchd.in/" target="_blank" rel="noopener">Chandigarh University</a>, elected student leader, athlete and content creator.',
   roles: [
     'Computer Science Engineer',
     'Founder · Avenor OS',
