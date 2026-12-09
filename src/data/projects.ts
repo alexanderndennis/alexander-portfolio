@@ -17,6 +17,7 @@ export type Product = {
 export type Flagship = {
   eyebrow: string;
   name: string;
+  url: string;
   summary: string;
   products: Product[];
 };
@@ -24,6 +25,7 @@ export type Flagship = {
 export const flagship: Flagship = {
   eyebrow: 'Founder & lead engineer',
   name: 'Avenor OS',
+  url: 'https://avenoros.com',
   summary:
     'A family of multi-tenant management systems for community institutions. Each organisation gets its own secure workspace for its branches, people, roles, money and messages.',
   products: [
@@ -73,7 +75,7 @@ export const sideProjects: SideProject[] = [
     points: [
       'Public school website with <b>in-site text editing</b>, so staff update content without a developer.',
       'Staff and class portal with <b>class logins</b>; a timetable editor and assignments are being built for the staff launch.',
-      'A standalone build for this school, separate from School OS, delivered under Avenor OS.',
+      'A standalone build for this school, separate from School OS, delivered under <a href="https://avenoros.com" target="_blank" rel="noopener">Avenor OS</a>.',
     ],
     stack: ['Cloudflare Workers'],
     links: [{ label: 'jescorlearningcenter.com →', href: 'https://jescorlearningcenter.com' }],

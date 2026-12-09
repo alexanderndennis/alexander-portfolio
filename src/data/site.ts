@@ -15,7 +15,7 @@ export const site = {
   origin: 'Monrovia, Liberia → Punjab, India',
   /** HTML */
   lede:
-    'Computer Science Engineer with an interest in full-stack development, and founder of <strong>Avenor OS</strong>, building multi-tenant software that helps churches and schools run on clean data instead of paper. Third-year Computer Science &amp; Engineering student at Chandigarh University, elected student leader, athlete and content creator.',
+    'Computer Science Engineer with an interest in full-stack development, and founder of <a href="https://avenoros.com" target="_blank" rel="noopener"><strong>Avenor OS</strong></a>, building multi-tenant software that helps churches and schools run on clean data instead of paper. Third-year Computer Science &amp; Engineering student at Chandigarh University, elected student leader, athlete and content creator.',
   roles: [
     'Computer Science Engineer',
     'Founder · Avenor OS',
@@ -51,7 +51,7 @@ export const story = {
   paragraphs: [
     'I grew up in Bardnersville, Kebbah Community, Monrovia, in a home where critical thinking and decision making were encouraged as a way to solve problems. My father, <strong>Joseph B. Dennis</strong>, is a Mechanical Engineer and an Assistant Professor at the College of Engineering, University of Liberia. Watching him work taught me that engineering is a way of life: serving people creatively, innovatively and productively to improve their wellbeing and of those of the society at large.',
     'After high school I spent almost two years studying Network Engineering at Blue Crest University in Congo Town, which gave me a grounding in how systems talk to each other. I then moved to India for my bachelor’s in Computer Science &amp; Engineering at <strong>Chandigarh University</strong>, where I found my focus: full-stack development.',
-    'Years of serving in church leadership and media teams showed me how much community organisations struggle with records, finances and communication. That is the problem I set out to solve with <strong>Avenor OS</strong>. Outside the code, I lead student bodies, play football and basketball, and make content that brings Liberian and Indian culture together.',
+    'Years of serving in church leadership and media teams showed me how much community organisations struggle with records, finances and communication. That is the problem I set out to solve with <a href="https://avenoros.com" target="_blank" rel="noopener"><strong>Avenor OS</strong></a>. Outside the code, I lead student bodies, play football and basketball, and make content that brings Liberian and Indian culture together.',
   ],
   credo: { quote: 'Be the change you want to see.', cite: 'My personal philosophy' },
 };
@@ -106,7 +106,7 @@ export const faith = {
 
 export const contact = {
   heading: 'Let’s build something',
-  intro: 'Open to internships, collaborations and conversations about Avenor OS.',
+  intro: 'Open to internships, collaborations and conversations about Avenor OS (avenoros.com).',
   emails: [
     { label: 'Personal & opportunities', address: 'nyamiehdennis@gmail.com' },
     { label: 'Avenor OS for your church or school', address: 'theavenoros@gmail.com' },
@@ -115,6 +115,7 @@ export const contact = {
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/alexander-dennis-256198329' },
     { label: 'GitHub', href: 'https://github.com/alexanderndennis' },
     { label: 'Instagram', href: 'https://www.instagram.com/indian_cowboy__/' },
+    { label: 'Avenor OS', href: 'https://avenoros.com' },
     { label: 'Avenor Church OS', href: 'https://church.avenoros.com' },
   ],
 };
